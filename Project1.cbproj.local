@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/05/14 10:10:12.051.cpp,C:\Users\ISSER TECH\Documents\RAD Studio\Projets\Unit1.cpp=C:\Users\ISSER TECH\Documents\calcula\Unit1.cpp</Transaction>
+    <Transaction>2025/05/14 10:10:12.051.h,C:\Users\ISSER TECH\Documents\RAD Studio\Projets\Unit1.h=C:\Users\ISSER TECH\Documents\calcula\Unit1.h</Transaction>
+    <Transaction>2025/05/14 10:10:12.051.dfm,C:\Users\ISSER TECH\Documents\RAD Studio\Projets\Unit1.dfm=C:\Users\ISSER TECH\Documents\calcula\Unit1.dfm</Transaction>
+    <Transaction>2025/05/14 10:10:16.413.cbproj,C:\Users\ISSER TECH\Documents\RAD Studio\Projets\Project1.cbproj=C:\Users\ISSER TECH\Documents\calcula\Project1.cbproj</Transaction>
+  </Transactions>
+</BorlandProject>
